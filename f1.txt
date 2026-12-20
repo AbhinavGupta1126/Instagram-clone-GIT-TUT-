@@ -1,2 +1,3 @@
 
 My name is abhinav
+making a commit in github and locally then run git push. It will be rejected, and the error text tells you why. Run git pull, then git push.
